@@ -31,6 +31,10 @@ flowchart LR
     Q --> DB[("ZTIF9098")]
     DB --> R["📋 방금 넣은 데이터<br>바로 조회"]
 ```
+<p align="center">
+  <img src="ad1.png" width="49%">
+  <img src="ad2.png" width="49%">
+</p>
 
 ---
 
